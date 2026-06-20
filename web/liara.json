@@ -1,0 +1,7 @@
+{
+  "platform": "next",
+  "app": "jorino",
+  "build": {
+    "location": "iran"
+  }
+}
